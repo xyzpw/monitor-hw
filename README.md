@@ -1,6 +1,8 @@
 # monitorhw
 Small Linux tool for monitoring hardware sensors, memory, and swap usage.
 
+![](https://img.shields.io/github/downloads/xyzpw/monitor-hw/total)
+
 ## Installation
 Use `make` command in repo directory after cloning:
 ```bash
