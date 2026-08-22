@@ -1,0 +1,7 @@
+monitorhw
+
+# ignore saved files from script
+*.txt
+
+# keep compile flags file
+!compile_flags.txt
